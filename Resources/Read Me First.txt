@@ -19,4 +19,4 @@ That's it. Pick a profile from the fan icon in the menu bar.
 Undo: choose the macOS profile, or turn the helper off in FanPilot > Helper,
 then move FanPilot to the Bin. The fans go back to macOS.
 
-Source code, help and issues: https://github.com/antonarnaudov/FanPilot
+Source code, help and issues: https://github.com/ArnaudovOpenSource/FanPilot

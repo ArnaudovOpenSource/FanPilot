@@ -1,7 +1,7 @@
 # FanPilot
 
-[![Latest release](https://img.shields.io/github/v/release/antonarnaudov/FanPilot)](https://github.com/antonarnaudov/FanPilot/releases/latest)
-[![CI](https://github.com/antonarnaudov/FanPilot/actions/workflows/ci.yml/badge.svg)](https://github.com/antonarnaudov/FanPilot/actions/workflows/ci.yml)
+[![Latest release](https://img.shields.io/github/v/release/ArnaudovOpenSource/FanPilot)](https://github.com/ArnaudovOpenSource/FanPilot/releases/latest)
+[![CI](https://github.com/ArnaudovOpenSource/FanPilot/actions/workflows/ci.yml/badge.svg)](https://github.com/ArnaudovOpenSource/FanPilot/actions/workflows/ci.yml)
 ![macOS 26+](https://img.shields.io/badge/macOS-26%2B-blue)
 ![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-M1%E2%80%93M4-lightgrey)
 [![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -35,21 +35,21 @@ It's designed in Apple's current design language, Liquid Glass: a floating glass
 
 Requires an Apple Silicon Mac with **macOS 26 or later**.
 
-1. Download **FanPilot-x.y.z.dmg** from the [latest release](https://github.com/antonarnaudov/FanPilot/releases/latest), open it and drag **FanPilot** onto **Applications**.
+1. Download **FanPilot-x.y.z.dmg** from the [latest release](https://github.com/ArnaudovOpenSource/FanPilot/releases/latest), open it and drag **FanPilot** onto **Applications**.
 2. Open FanPilot from Applications. FanPilot isn't notarized by Apple yet (no Developer ID), so the first time macOS says it can't check the app. Click **Done**, then go to **System Settings → Privacy & Security**, scroll to *"FanPilot" was blocked* and click **Open Anyway**. Or, in Terminal:
    ```bash
    xattr -dr com.apple.quarantine /Applications/FanPilot.app
    ```
 3. Allow the fan helper. It's built into the app; there is no separate installer. FanPilot registers it with macOS (Apple's `SMAppService`) and macOS asks you once: click **Open Login Items…** in FanPilot and turn FanPilot on under *Allow in the Background*.
 
-Pick a profile from the fan icon in the menu bar. Deleting FanPilot removes the helper with it. Every release is built by GitHub Actions from its tag, with SHA-256 checksums in `SHA256SUMS.txt` and [build provenance](https://docs.github.com/en/actions/concepts/security/artifact-attestations) you can check with `gh attestation verify FanPilot-x.y.z.dmg --repo antonarnaudov/FanPilot`.
+Pick a profile from the fan icon in the menu bar. Deleting FanPilot removes the helper with it. Every release is built by GitHub Actions from its tag, with SHA-256 checksums in `SHA256SUMS.txt` and [build provenance](https://docs.github.com/en/actions/concepts/security/artifact-attestations) you can check with `gh attestation verify FanPilot-x.y.z.dmg --repo ArnaudovOpenSource/FanPilot`.
 
 ## Build from source
 
 Needs macOS 26 or later and Xcode 26 or later.
 
 ```bash
-git clone https://github.com/antonarnaudov/FanPilot.git
+git clone https://github.com/ArnaudovOpenSource/FanPilot.git
 cd FanPilot
 make install        # builds build/FanPilot.app, copies it to /Applications and opens it
 ```

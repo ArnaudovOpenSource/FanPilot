@@ -48,7 +48,7 @@ struct GeneralSettings: View {
             Section {
                 LabeledContent("Version", value: FanPilot.appVersion)
                 LabeledContent("Helper", value: FanPilot.version)
-                Link("FanPilot on GitHub", destination: URL(string: "https://github.com/antonarnaudov/FanPilot")!)
+                Link("FanPilot on GitHub", destination: URL(string: "https://github.com/ArnaudovOpenSource/FanPilot")!)
             }
         }
         .formStyle(.grouped)

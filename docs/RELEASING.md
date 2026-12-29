@@ -43,5 +43,5 @@ Signing alone (certificate, no notary secrets) also works; the release is then s
 
 ```sh
 shasum -a 256 FanPilot-<version>.dmg       # compare with SHA256SUMS.txt
-gh attestation verify FanPilot-<version>.dmg --repo antonarnaudov/FanPilot
+gh attestation verify FanPilot-<version>.dmg --repo ArnaudovOpenSource/FanPilot
 ```

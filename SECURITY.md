@@ -18,4 +18,4 @@ The app itself runs as you and needs no special permissions to read sensors.
 
 ## Reporting a vulnerability
 
-Please don't open a public issue. Use GitHub's [private vulnerability reporting](https://github.com/antonarnaudov/FanPilot/security/advisories/new) for this repository, with steps to reproduce. You'll get an answer as soon as possible.
+Please don't open a public issue. Use GitHub's [private vulnerability reporting](https://github.com/ArnaudovOpenSource/FanPilot/security/advisories/new) for this repository, with steps to reproduce. You'll get an answer as soon as possible.

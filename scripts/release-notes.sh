@@ -12,7 +12,7 @@ cd "$(dirname "$0")/.."
 VERSION="${1:-$(tr -d '[:space:]' < VERSION)}"
 NOTARIZED=0
 if [ "${2:-}" = "--notarized" ]; then NOTARIZED=1; fi
-REPO="antonarnaudov/FanPilot"
+REPO="ArnaudovOpenSource/FanPilot"
 
 # The lines between "## <version> …" and the next "## " heading, without
 # leading blank lines ($(…) drops the trailing ones).

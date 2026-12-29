@@ -4,7 +4,7 @@ Thanks for helping. Reports from Macs other than the MacBook Pro M4 Pro it was b
 
 ## Reporting a problem or a new Mac
 
-Open an [issue](https://github.com/antonarnaudov/FanPilot/issues) with:
+Open an [issue](https://github.com/ArnaudovOpenSource/FanPilot/issues) with:
 
 - Mac model (`sysctl -n hw.model`), chip and macOS version.
 - What you expected and what happened.
